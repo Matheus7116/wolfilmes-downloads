@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: WolFilmes-Setup-1.0.0.exe
+    sha512: 0x6QV1xUSM+E0Ms3L1Zgr/MRSNM0xmJOktLvygg02Oj4X8POtbnfIjrhA8u+5uE5wwR0g3Ul47SzxLI88Y6BBA==
+    size: 84343013
+path: WolFilmes-Setup-1.0.0.exe
+sha512: 0x6QV1xUSM+E0Ms3L1Zgr/MRSNM0xmJOktLvygg02Oj4X8POtbnfIjrhA8u+5uE5wwR0g3Ul47SzxLI88Y6BBA==
+releaseDate: '2026-08-30T01:12:55.718Z'
